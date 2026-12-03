@@ -1,3 +1,9 @@
+overrides:
+  # The precomputed colors export does not use Astryx's UI peers.
+  '@team581/astryx-theme>@astryxdesign/core': '-'
+  '@team581/astryx-theme>lucide-react': '-'
+  '@team581/astryx-theme>react': '-'
+
 minimumReleaseAgeExclude:
   - '@astrojs/check@0.9.11'
   - '@oxfmt/binding-android-arm-eabi@0.74.0'
@@ -41,3 +47,4 @@ minimumReleaseAgeExclude:
   - knip@6.42.1
   - oxfmt@0.74.0
   - oxlint@1.89.0
+  - '@team581/astryx-theme@1.2.1'

@@ -1,6 +1,7 @@
 import type { KnipConfig } from 'knip';
 
 const config: KnipConfig = {
+	entry: ['src/index.ts', 'src/styles.css'],
 	project: ['src/**/*.{ts,astro,mdx,css}', '*.ts'],
 	compilers: {
 		css: (text: string) =>

@@ -8,8 +8,7 @@
 	},
 	"files": [
 		"dist",
-		"src/Head.astro",
-		"src/styles.css"
+		"src/Head.astro"
 	],
 	"type": "module",
 	"exports": {
@@ -18,13 +17,13 @@
 			"import": "./dist/index.js"
 		},
 		"./Head.astro": "./src/Head.astro",
-		"./styles.css": "./src/styles.css"
+		"./styles.css": "./dist/styles.css"
 	},
 	"publishConfig": {
 		"access": "public"
 	},
 	"scripts": {
-		"build": "zshy",
+		"build": "zshy && node scripts/build-styles.mjs",
 		"format": "oxfmt --check",
 		"format:fix": "oxfmt",
 		"knip": "knip",
@@ -39,6 +38,7 @@
 	"devDependencies": {
 		"@astrojs/check": "0.9.12",
 		"@astrojs/starlight": "0.43.2",
+		"@team581/astryx-theme": "^1.2.1",
 		"@tsconfig/recommended": "1.0.14",
 		"@tsconfig/strictest": "2.0.9",
 		"@types/node": "26.6.11",
