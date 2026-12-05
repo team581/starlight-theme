@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.2.0](https://github.com/team581/starlight-theme/compare/v1.1.0...v1.2.0) (2026-12-05)
+
+
+### Features
+
+* share Starlight color tokens with Astryx ([952deaf](https://github.com/team581/starlight-theme/commit/952deafbdd3398a276ede8d498f8cc1419344ca3))
+
 ## [1.1.0](https://github.com/team581/starlight-theme/compare/v1.0.0...v1.1.0) (2026-11-15)
 
 
