@@ -41,7 +41,7 @@
 		"@team581/astryx-theme": "^1.2.1",
 		"@tsconfig/recommended": "1.0.14",
 		"@tsconfig/strictest": "2.0.9",
-		"@types/node": "26.6.11",
+		"@types/node": "26.6.12",
 		"astro": "7.4.14",
 		"knip": "6.52.0",
 		"oxfmt": "0.82.0",
