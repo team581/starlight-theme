@@ -37,7 +37,7 @@
 	},
 	"devDependencies": {
 		"@astrojs/check": "0.9.12",
-		"@astrojs/starlight": "0.43.2",
+		"@astrojs/starlight": "0.43.3",
 		"@team581/astryx-theme": "^1.2.1",
 		"@tsconfig/recommended": "1.0.14",
 		"@tsconfig/strictest": "2.0.9",
