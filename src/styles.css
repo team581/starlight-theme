@@ -1,6 +1,12 @@
 @import '@fontsource-variable/source-sans-3/wght.css';
 
 :root {
+	--sl-text-h1: var(--sl-text-3xl);
+	--sl-text-h2: var(--sl-text-2xl);
+	--sl-text-h3: var(--sl-text-xl);
+	--sl-text-h4: var(--sl-text-lg);
+	--sl-text-h5: var(--sl-text-base);
+	--team581-radius: 0.5rem;
 	--team581-font-heading: 'Source Sans 3 Variable', var(--sl-font-system);
 }
 
@@ -8,4 +14,45 @@
 	font-family: var(--team581-font-heading);
 	/* Match the perceived size of Starlight's system font despite Source Sans 3's lower x-height. */
 	font-size-adjust: 0.52;
+}
+
+.content-panel + .content-panel {
+	border-top: none;
+	padding-top: 0;
+}
+
+.right-sidebar {
+	border-inline-start: none;
+}
+
+#starlight__sidebar .large,
+#starlight__on-this-page {
+	font-size: var(--sl-text-base);
+}
+
+starlight-toc a {
+	font-size: var(--sl-text-sm);
+}
+
+#starlight__sidebar [aria-current='page'] {
+	color: var(--sl-color-text-accent);
+	background-color: color-mix(in srgb, currentColor 9%, transparent);
+	border-radius: var(--team581-radius);
+	font-weight: 700;
+}
+
+.starlight-aside {
+	border: 1px solid color-mix(in srgb, var(--sl-color-asides-border) 30%, transparent);
+	border-radius: var(--team581-radius);
+	background-color: color-mix(in srgb, var(--sl-color-asides-border) 7%, transparent);
+	padding: 0.75rem 1rem;
+}
+
+.starlight-aside:is(.starlight-aside--note, .starlight-aside--tip) {
+	--sl-color-asides-border: var(--sl-color-accent);
+	--sl-color-asides-text-accent: var(--sl-color-text-accent);
+}
+
+.expressive-code {
+	--ec-brdRad: var(--team581-radius);
 }
