@@ -61,7 +61,7 @@
 			"onFail": "warn"
 		}
 	},
-	"packageManager": "pnpm@12.30.1",
+	"packageManager": "pnpm@12.31.0",
 	"zshy": {
 		"exports": {
 			".": "./src/index.ts"
