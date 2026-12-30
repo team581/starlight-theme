@@ -43,10 +43,10 @@
 		"@tsconfig/strictest": "2.0.9",
 		"@types/node": "26.6.12",
 		"astro": "7.4.14",
-		"knip": "6.52.0",
+		"knip": "6.59.0",
 		"oxfmt": "0.85.0",
 		"oxlint": "1.100.0",
-		"oxlint-tsgolint": "7.1.2000",
+		"tsrs": "7.1.0",
 		"typescript": "6.0.3",
 		"zshy": "0.8.1"
 	},
