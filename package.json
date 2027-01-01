@@ -42,7 +42,7 @@
 		"@tsconfig/recommended": "1.0.14",
 		"@tsconfig/strictest": "2.0.9",
 		"@types/node": "26.6.12",
-		"astro": "7.5.5",
+		"astro": "7.5.7",
 		"knip": "6.59.0",
 		"oxfmt": "0.85.0",
 		"oxlint": "1.100.0",
